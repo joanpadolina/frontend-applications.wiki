@@ -7,17 +7,23 @@ Hoorcollege in het Tropenmuseum in Amsterdam. Voornamelijk inhoudelijk verteld o
 Voor de framework onderzoek heb ik gekozen om Vue te leren omdat dit mij interessant lijkt. Volgens de documentatie is het makkelijk te leren en is alleen gebaseerd op "view".
 
 **Wat is VUE? en Waarom gebruiken we VUE**
-* vitual DOM
-* Styling 
-* renderen van pagina's
-* veel data die met frontend wordt weergegeven waarbij gebruikers mee een interactie kan vormen. De data van het tropenmuseum.
-* Dynamische data's 
+1. vitual DOM
+1. Styling 
+1. renderen van pagina's
+1.* veel data die met frontend wordt weergegeven waarbij gebruikers mee een interactie kan vormen. De data van het tropenmuseum.
+1. Dynamische data's 
 
 * Webpack
 * SparQL
 * Document endpoint en koloniale terretoria
 * Build tools
 * Bundling
+
+### Concept
+
+**Party Evolution**
+Voor mijn eerste concept wil ik van de data allerlei genotsmiddelen erbij halen met daarbij de muzikale kunsten. Door de tijden heen wil ik laten zien hoe muziek en genot veranderd en dit vergelijk per land. Het concept laat vooral zien dat men meer in verhalende lijn laat zien wat er door de jaren heen gebeurd. 
+
 ## Woensdag
 ## Donderdag
 ## Vrijdag
