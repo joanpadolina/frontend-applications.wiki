@@ -3,15 +3,15 @@ Hoorcollege in het Tropenmuseum in Amsterdam. Voornamelijk inhoudelijk verteld o
 
 ## Dinsdag
 * Framework
+
 Voor de framework onderzoek heb ik gekozen om Vue te leren omdat dit mij interessant lijkt. Volgens de documentatie is het makkelijk te leren en is alleen gebaseerd op "view".
 
-**Wat is VUE?**
+**Wat is VUE? en Waarom gebruiken we VUE**
 * vitual DOM
 * Styling 
 * renderen van pagina's
-
-
-
+* veel data die met frontend wordt weergegeven waarbij gebruikers mee een interactie kan vormen. De data van het tropenmuseum.
+* Dynamische data's 
 
 * Webpack
 * SparQL
