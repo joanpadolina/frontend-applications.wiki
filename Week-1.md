@@ -22,6 +22,7 @@ Voor de framework onderzoek heb ik gekozen om Vue te leren omdat dit mij interes
 ### Concept
 
 **Party Evolution**
+
 Voor mijn eerste concept wil ik van de data allerlei genotsmiddelen erbij halen met daarbij de muzikale kunsten. Door de tijden heen wil ik laten zien hoe muziek en genot veranderd en dit vergelijk per land. Het concept laat vooral zien dat men meer in verhalende lijn laat zien wat er door de jaren heen gebeurd. 
 
 ## Woensdag
