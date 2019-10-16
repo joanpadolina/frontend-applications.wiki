@@ -21,9 +21,13 @@ Voor de framework onderzoek heb ik gekozen om Vue te leren omdat dit mij interes
 
 ### Concept
 
-**Party Evolution**
+**Evolution of smoking **
 
-Voor mijn eerste concept wil ik van de data allerlei genotsmiddelen erbij halen met daarbij de muzikale kunsten. Door de tijden heen wil ik laten zien hoe muziek en genot veranderd en dit vergelijk per land. Het concept laat vooral zien dat men meer in verhalende lijn laat zien wat er door de jaren heen gebeurd. 
+Doelgroep: Rokers
+Het doel: Welke redenen hebben mensen van vroeger nodig om te roken.
+
+Roken valt onder verslavende middelen die je kan gebruiken tegen stress of andere redenen. Met mijn concept wil ik de verandering van het roken weergeven. Tegenwoordig bestaat er een E-sigaret en is normaal in 2019. Maar door de tijd heen is het manier van roken natuurlijk veranderd. 
+
 
 ## Woensdag
 ## Donderdag
