@@ -30,5 +30,27 @@ Roken valt onder verslavende middelen die je kan gebruiken tegen stress of ander
 
 
 ## Woensdag
+* SparQL
+Voor mijn concept wil ik alle pijpen inverband met roogerei erbij gehaald. 
+
+````PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?cho ?title ?typeLabel ?placeName WHERE {
+<https://hdl.handle.net/20.500.11840/termmaster14607>  skos:narrower* ?type . #de termmaster van rookgerei
+      ?type skos:prefLabel ?typeLabel . #hier wil ik de naam terug krijgen van het type 
+      ?cho edm:object ?type; 
+           dc:title ?title .  # hier wil ik de titel van het voorwerp
+  ?cho dct:spatial ?place ;
+       dc:title ?title . 
+  ?place skos:prefLabel ?placeName .
+           
+}
+````
+
 ## Donderdag
 ## Vrijdag
