@@ -60,7 +60,8 @@ Ik ben vooral aan de slag geweest om de Vue-Cli te installeren met daarin de Hel
 Daarna ben ik vooral bezig geweest om de verschillende components met elkaar te linken waardoor ik op verschillende .vue kon werken. Dit was vervolgens waar ik lang mee bezig bent geweest en uiteindelijk maar een andere tutorial gevolgd om het te laten rusten. 
 Het hele concept van Vue is verschillende components aanmaken met elk een eigen script en stijling. 
 
-Belangrijke systax van Vue zijn onderandere:
+Belangrijke systax van Vue zijn onder andere:
+
 v-bind, v-bind:key, v-for, v-if
 export default, data(){}, 
 
