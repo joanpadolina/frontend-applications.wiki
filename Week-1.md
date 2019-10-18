@@ -53,4 +53,15 @@ SELECT ?cho ?title ?typeLabel ?placeName WHERE {
 ````
 
 ## Donderdag
+Een lange dag. Vandaag heb ik voornamelijk gekeken hoe Vue in elkaar zit en ben er achter gekomen dat voor mij best een enge framework is. Ik heb bepaalde toepassingen achterwegen moeten laten en moest vooral opnieuw beginnen met leren. Ook heb ik gemerkt dat ik te snel dingen wil uitvoeren waardoor ik langer bezig be dan als ik gewoon rustig begonnen ben.
+
+In Vue:
+Ik ben vooral aan de slag geweest om de Vue-Cli te installeren met daarin de Helloword voorbeeld gepakt als een basis. 
+Daarna ben ik vooral bezig geweest om de verschillende components met elkaar te linken waardoor ik op verschillende .vue kon werken. Dit was vervolgens waar ik lang mee bezig bent geweest en uiteindelijk maar een andere tutorial gevolgd om het te laten rusten. 
+Het hele concept van Vue is verschillende components aanmaken met elk een eigen script en stijling. 
+
+Belangrijke systax van Vue zijn onderandere:
+v-bind, v-bind:key, v-for, v-if
+export default, data(){}, 
+
 ## Vrijdag
