@@ -31,7 +31,7 @@ Roken valt onder verslavende middelen die je kan gebruiken tegen stress of ander
 
 ## Woensdag
 * SparQL
-Voor mijn concept wil ik alle pijpen inverband met roogerei erbij gehaald. 
+Voor mijn concept wil ik alle pijpen in verband met rookgerei erbij gehaald. 
 
 ````PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
