@@ -2,7 +2,7 @@
 
 Vue.js is een "progressive javascript framework" die het maken van website met dynamische data een stuk makkelijker maakt. Doordat het programma "open source" is kan iedereen er gebruik van maken en is het tevens ook het meest lichtste framework die er is.
 
-## eerste ontmoeting 
+## eersteontmoeting
 
 Voor het installeren van Vue door middel van de VUE website de "HelloWorld" geïnstalleerd die eigenlijk een opzet maakt voor jouw om te gebruiken. Dit is vooral handig als je niet alles pakketen van vue 1-voor-1 wilt downloaden. Voordat ik de vue cli heb geïnstalleerd keek ik hoe je het handmatig kon downloaden. Ik ben er snel achter gekomen dat er heel wat bij komt kijken daarom heb ik ervoor gekozen om de CLI versie te downloaden met de "HelloWorld" voorbeeld. 
 
@@ -18,7 +18,7 @@ export default {
     Header
   }
 ```
-## e x p o r t s 
+## exports 
 
 Het belangrijkste wat je moet weten van Vue is dat je niet zomaar code in de script kan plaatsten en hopen dat dit werkt. Voor Vue heb je de volgende nodig:
 
