@@ -34,6 +34,7 @@ methods(){
 created(){
 }
 
-```
+````
+
 Binnen in de brackets plaats je de code die je wilt gebruiken. Hoewel het nog niet helemaal duidelijk is waar je het bepaalde code plaatst weet ik wel dat als je het buiten de brackets plaats de code niet dat draaien.  
 Met dit begrip heb ik vooral moeite mee omdat, ik code moet ordenen in zijn categorie. De reden hiervoor is te weinig javascript skills om te begrijpen hoe je code van elkaar afhoud en aan kan roepen.
