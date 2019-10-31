@@ -12,6 +12,10 @@ Wat is mijn concept...
 Ik ben constant aan het veranderen van mijn concept en kan geen besluit te maken hierover. Ik loop vast met het feit dat ik niet weet wat interessant is om te kunnen doen met de data. Ik heb verschillende rookgerei gepakt uit de data base maar begin toch te twijfelen of dit interessant genoeg is.
 
 Ik ben hier lang aan het piekeen en ondertussen bekijk verschillende npm packages bedoeld voor Vue. Genoeg te vinden maar gebruik er van is lastig op te zoeken.
+
+**Gastsprekers**
+Interessante verhalen gehoord over Vue. De jongens die er aan hebben gewerkt gaf als goude tip: "begin met vanila.js". En dit is wel een tip die ik wil opakken.
+
 ## Woensdag
 
 Stijlen.. maar niet goed.
