@@ -48,10 +48,13 @@ De afgelopen weken heb ik voor het eerst een kennismaking gemaakt met het framew
 Allereerst, Vue is de eerste Framework waar ik mee heb gewerkt en had dus geen verwachting hoe alles zou gaan. Hoewel ik behoorlijk eng vond aangezien mijn Javascript niet helemaal up-to-date was. Maar was ik voornamelijk had met Vue is weten wat ik er mee kan doen. Ik voelde mij vrij in de programma en had het gevoel dat ik alles kon maken. De SparQL inladen en converteren naar JSON volgens Laurens zijn code heeft bij mij al op de tweede dag van frameworks gewerkt en dacht "zo de rest moet niet moeilijk zijn".
 
 **Nou wat had ik het mis!**
+
 Ik wist gewoon niet meer waar ik moest beginnen met VUE. Ik heb de documentatie gelezen en proberen te begrijpen. Ik heb me verdiept in de video uitleg van verschillenden mensen maar ik begreep er te weinig van. Het was echt de raarste weken omdat, ik het gevoel had veel gedaan te hebben maar toch te weinig. Zo liep ik al snel tegen mijn eigen concept aan. 
 Na het proberen en bekijken van verschillende tutorials voelt het niet alsof ik wat heb geleerd van VUE. En om eerlijk te zijn heb ik geen idee of ik daadwerkelijk wat heb gedaan. Het is zo raar aangezien ik eigenlijk non-stop mee bezig ben geweest en zelf na lestijden nog heb zitten kijken en proberen. Wellicht denk ik er te moeilijk over na en ben ik mezelf aan het straffen omdat ik mijn einddoel niet heb gehaald of weinig van heb kunnen doen. 
 
 **Voor de volgende keer**
+
+![aa](https://media.giphy.com/media/lNubxCPAPvSUw/giphy.gif)
 
 Ik wil hiervan leren en de volgende keer beter mijn best doen ik begrijpen en lezen van documenten. Werken aan mijn engels in een Pre omdat ik toch het gevoel heb dat door het engels ik minder begrijp dan ik denk. Alle documenten zijn in het engels en moet dit beter begrijpen.
 
