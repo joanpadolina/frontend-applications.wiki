@@ -1,3 +1,4 @@
+![vues](https://github.com/joanpadolina/frontend-applications/blob/master/wiki-image/vuesvg.png)
 # Introductie
 
 Vue.js is een "progressive javascript framework" die het maken van website met dynamische data een stuk makkelijker maakt. Doordat het programma "open source" is kan iedereen er gebruik van maken en is het tevens ook het meest lichtste framework die er is.
@@ -42,3 +43,27 @@ Met dit begrip heb ik vooral moeite mee omdat, ik code moet ordenen in zijn cate
 ## Reflectie
 
 De afgelopen weken heb ik voor het eerst een kennismaking gemaakt met het framework en de manier van werken ervan. Ik dacht dat door het Block Tech van afgelopen jaar, makkelijker zou zijn om het te begrijpen hoe het systeem werkt. Ik ben snel achtergekomen dat, omdat ik gewerkt heb met een andere templating tool View, ik wel begreep hoe je bepaalde data kan renderen. Nadeel van VUE is de manier van denken weer anders is dan ik gewend ben. Je merkt al gauw wanneer je javascript kennis niet voldoende is voor dit vak. Het was voornamelijk moeilijk navigeren en het plaatsen van code. Hierdoor ben ik meer tutorials gaan kijken en proberen zelf codes in te voeren die ik ken. En dat wordt niet altijd gepakt zoals een console.log. Wat ook eng was is het gebruik van andersman code zoals die van Laurens om data van de Sparql queries te krijgen en te renderen. Hierdoor ontstaat er een niveau verschil tussen begrip en zelf de code schrijven. 
+
+![bad](https://github.com/joanpadolina/frontend-applications/blob/master/wiki-image/nee.png)
+Allereerst, Vue is de eerste Framework waar ik mee heb gewerkt en had dus geen verwachting hoe alles zou gaan. Hoewel ik behoorlijk eng vond aangezien mijn Javascript niet helemaal up-to-date was. Maar was ik voornamelijk had met Vue is weten wat ik er mee kan doen. Ik voelde mij vrij in de programma en had het gevoel dat ik alles kon maken. De SparQL inladen en converteren naar JSON volgens Laurens zijn code heeft bij mij al op de tweede dag van frameworks gewerkt en dacht "zo de rest moet niet moeilijk zijn".
+
+**Nou wat had ik het mis!**
+Ik wist gewoon niet meer waar ik moest beginnen met VUE. Ik heb de documentatie gelezen en proberen te begrijpen. Ik heb me verdiept in de video uitleg van verschillenden mensen maar ik begreep er te weinig van. Het was echt de raarste weken omdat, ik het gevoel had veel gedaan te hebben maar toch te weinig. Zo liep ik al snel tegen mijn eigen concept aan. 
+Na het proberen en bekijken van verschillende tutorials voelt het niet alsof ik wat heb geleerd van VUE. En om eerlijk te zijn heb ik geen idee of ik daadwerkelijk wat heb gedaan. Het is zo raar aangezien ik eigenlijk non-stop mee bezig ben geweest en zelf na lestijden nog heb zitten kijken en proberen. Wellicht denk ik er te moeilijk over na en ben ik mezelf aan het straffen omdat ik mijn einddoel niet heb gehaald of weinig van heb kunnen doen. 
+
+**Voor de volgende keer**
+
+Ik wil hiervan leren en de volgende keer beter mijn best doen ik begrijpen en lezen van documenten. Werken aan mijn engels in een Pre omdat ik toch het gevoel heb dat door het engels ik minder begrijp dan ik denk. Alle documenten zijn in het engels en moet dit beter begrijpen.
+
+Als tweede verbeterpunt wil ik werken aan mijn Javascript en weer back to Basic. Vanila js is al een paar keer opgenoemd en hierdoor vind ik het toch belangrijk om beter begrip te hebben op frameworks en andere toepassingen. Ik merkte ook dat ik bepaalde dingen niet heb kunnen doen zoals, stijlen, localstorage gebruiken en zelf routen.. Dit vind ik zelf echt jammer en had gehoopt dit te kunnen doen voor de deadline.  
+
+Derde niet opgeven, blijven volhouden. Niet mezelf vergelijken met andere die al voorruit zijn. Mij tijd nemen om echt de Documenten te lezen. Dit is echt een groot struikelblok bij mij. Ik wil te snel erdoor heen gaan en ik merkte met Vue dat het echt niet mogelijk is. Ik ben niet iemand die snel afgeleid is en ik heb ook alle aandacht gehad op mijn framework deze twee weken. Dus wat er tussenin de weken is gebeurd is een raadsel voor mij. 
+
+
+
+![god](https://github.com/joanpadolina/frontend-applications/blob/master/wiki-image/goed.png)
+
+**Even wat positiefs**
+
+De eerste paar dagen van Vue was goed, okay en zelf wow zo makkelijk. Ik heb ik no time data in geladen en kunnen uploaden naar mijn statische HTML. Tegen het einde van de week kwam ik erachter hoe je componenten aanmaak en hoe dit kon plaatsen in je pagina. Ik wist niet helemaal hoe je dit in de praktijk zou gebruiken en had het gevoel dat ik gewoon losse divjes aan het maken ben met Vue componenten. 
+Maar toch fijn om kennis te mogen maken op de verschillende manieren hoe je data's op een template kan plaatsen. 
