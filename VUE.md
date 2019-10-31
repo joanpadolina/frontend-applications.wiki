@@ -40,6 +40,9 @@ created(){
 Binnen in de brackets plaats je de code die je wilt gebruiken. Hoewel het nog niet helemaal duidelijk is waar je het bepaalde code plaatst weet ik wel dat als je het buiten de brackets plaats de code niet dat draaien.  
 Met dit begrip heb ik vooral moeite mee omdat, ik code moet ordenen in zijn categorie. De reden hiervoor is te weinig javascript skills om te begrijpen hoe je code van elkaar afhoud en aan kan roepen.
 
+## Documentatie
+Er is veel gedocumenteerd waardoor je goed op weg geholpen wordt. Als de taal een beetje begrijpt en weet waar je stukjes codes het beste kan plaatsen is het wel te overzien. Maar zolang je engels en javascript een twijfel geval is wordt het al gauw tricky. Maar je hebt wel een ruim aanbod aan packages en je hoeft bijna zelf niks te coderen.
+
 ## Reflectie
 
 De afgelopen weken heb ik voor het eerst een kennismaking gemaakt met het framework en de manier van werken ervan. Ik dacht dat door het Block Tech van afgelopen jaar, makkelijker zou zijn om het te begrijpen hoe het systeem werkt. Ik ben snel achtergekomen dat, omdat ik gewerkt heb met een andere templating tool View, ik wel begreep hoe je bepaalde data kan renderen. Nadeel van VUE is de manier van denken weer anders is dan ik gewend ben. Je merkt al gauw wanneer je javascript kennis niet voldoende is voor dit vak. Het was voornamelijk moeilijk navigeren en het plaatsen van code. Hierdoor ben ik meer tutorials gaan kijken en proberen zelf codes in te voeren die ik ken. En dat wordt niet altijd gepakt zoals een console.log. Wat ook eng was is het gebruik van andersman code zoals die van Laurens om data van de Sparql queries te krijgen en te renderen. Hierdoor ontstaat er een niveau verschil tussen begrip en zelf de code schrijven. 
