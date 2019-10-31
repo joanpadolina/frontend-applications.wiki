@@ -1,10 +1,10 @@
-## Tropenmuseum 
-1. 🚬 [Concept](https://github.com/joanpadolina/frontend-applications/wiki/Concept)
-1. 💚 [Vue](https://github.com/joanpadolina/frontend-applications/wiki/VUE)
+## Tropenmuseum 🌴 
+1.  [Concept](https://github.com/joanpadolina/frontend-applications/wiki/Concept)
+1.  [Vue](https://github.com/joanpadolina/frontend-applications/wiki/VUE)
 1. ✨ [SparQL](https://github.com/joanpadolina/frontend-applications/wiki/SPARQL)
 
 
-## Logboek 📖 
+### Logboek 📖 
 Vue FrameWork, SparQl
 1. **[One week with VUE](https://github.com/joanpadolina/frontend-applications/wiki/Week-1)**
 1. **[Two weeks with VUE](https://github.com/joanpadolina/frontend-applications/wiki/Week-2-Vue)**
