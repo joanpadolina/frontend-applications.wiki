@@ -66,3 +66,5 @@ v-bind, v-bind:key, v-for, v-if
 export default, data(){}, 
 
 ## Vrijdag
+Vrijdag was een dag waarbij ik mijn wiki heb bijgewerkt en aan de opdracht gezeten. Voor de rest... 
+![borrelen](http://giphygifs.s3.amazonaws.com/media/8JCwuk8n2Y6iI/giphy.gif)
