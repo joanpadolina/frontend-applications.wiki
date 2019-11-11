@@ -2,7 +2,8 @@
 
 Herkansing feedback
 
--[ ] routing met verschillende richting op dezelfde pagina
+routing met verschillende richting op dezelfde pagina
 
--[ ] filters op map werkend
--[ ] concept beter laten zien in de Wiki
+filters op map werkend
+
+concept beter laten zien in de Wiki
