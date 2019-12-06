@@ -1,6 +1,6 @@
 ## Tropenmuseum 🌴 
 1.  [Concept](https://github.com/joanpadolina/frontend-applications/wiki/Concept)
-1. [Vue intro en codesnippets](https://github.com/joanpadolina/frontend-applications/wiki/vue-intro)
+1. [Vue intro en codesnippets](https://github.com/joanpadolina/frontend-applications/wiki/Vue-Introductie)
 1.  [Vue Reflectie](https://github.com/joanpadolina/frontend-applications/wiki/VUE)
 1. ✨ [SparQL](https://github.com/joanpadolina/frontend-applications/wiki/SPARQL)
 
