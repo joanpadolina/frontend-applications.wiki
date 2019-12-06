@@ -73,3 +73,10 @@ Derde niet opgeven, blijven volhouden. Niet mezelf vergelijken met andere die al
 
 De eerste paar dagen van Vue was goed, okay en zelf wow zo makkelijk. Ik heb ik no time data in geladen en kunnen uploaden naar mijn statische HTML. Tegen het einde van de week kwam ik erachter hoe je componenten aanmaak en hoe dit kon plaatsen in je pagina. Ik wist niet helemaal hoe je dit in de praktijk zou gebruiken en had het gevoel dat ik gewoon losse divjes aan het maken ben met Vue componenten. 
 Maar toch fijn om kennis te mogen maken op de verschillende manieren hoe je data's op een template kan plaatsen. 
+
+
+## Na de aanvulling
+
+Voor mijn aanvulling heb ik bepaalde elementen niet kunnen krijgen door tijd te kort en vooral door zelf uitpuzzelen hoe het te werk ging. Wat ik wel heb kunnen doen is mijn tijd nemen om de documentaties door te nemen en vooral veel kunnen experimenteren. Ik heb veel foutjes en lang kunnen zitten op problemen en dit zelf verholpen.
+
+Waar ik trots op ben is dat ik uiteindelijk mijn doel heb behaald door de map actief te maken en data's heb kunnen halen met een query code. Dit houd is dat ik de data heb kunnen bewerken tijdens de interacties. Ik heb dit met behulp van d3 kunnen regelen met het filteren van de data. Dus ik ben blij dat ik mijn oude website heb kunnen updaten naar een veel mooier en meer betekenisvolle website. 
